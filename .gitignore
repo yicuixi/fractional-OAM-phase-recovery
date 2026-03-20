@@ -1,8 +1,12 @@
 # Model checkpoints (too large for GitHub, upload to Zenodo separately)
 checkpoints/*.pth
 
-# Dataset (upload to Zenodo separately)
-DataSet/
+# Large raw datasets (upload to Zenodo separately)
+DataSet/0.1/
+DataSet/0.01/
+
+# Keep 1e-13 test set (150 images for cross-turbulence evaluation)
+!DataSet/1e-13/
 
 # Python
 __pycache__/
