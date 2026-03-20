@@ -1,0 +1,32 @@
+# Model checkpoints (too large for GitHub, upload to Zenodo separately)
+checkpoints/*.pth
+
+# Dataset (upload to Zenodo separately)
+DataSet/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Training outputs
+results/
+logs/
+*.log

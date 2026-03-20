@@ -1,0 +1,13 @@
+torch>=1.12.0
+torchvision>=0.13.0
+numpy
+Pillow
+matplotlib
+seaborn
+pandas
+tqdm
+scikit-learn
+scikit-image
+opencv-python
+psutil
+gputil
